@@ -18,7 +18,7 @@
     "axios": "^1.6.7",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "supabase": "^1.142.2"
+    "supabase": "^2.122.1"
   },
   "devDependencies": {
     "@biomejs/biome": "^1.5.3",
@@ -40,7 +40,6 @@
     "vite-tsconfig-paths": "^4.3.1"
   },
   "overrides": {
-    "form-data": "^4.0.4",
-    "tar": "^6.2.1"
+    "form-data": "^4.0.4"
   }
 }

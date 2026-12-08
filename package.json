@@ -38,5 +38,9 @@
     "typescript": "^5.3.3",
     "vite": "^5.1.0",
     "vite-tsconfig-paths": "^4.3.1"
+  },
+  "overrides": {
+    "form-data": "^4.0.4",
+    "tar": "^6.2.1"
   }
 }
